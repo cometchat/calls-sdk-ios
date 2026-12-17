@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CometChatCallsSDK",
-            url: "https://dl.cloudsmith.io/public/cometchat/cometchat/raw/versions/5.1.0/CometChatCallsSDK-5.1.0.zip",
-            checksum: "3d60c645ff3c8aa7a78d90467a5de1f2ab8ab8dfc429caf39d556f806c10394e"
+            url: "https://dl.cloudsmith.io/public/cometchat/cometchat/raw/versions/5.2.0/CometChatCallsSDK-5.2.0.zip",
+            checksum: "6ceed824fcf207f7f9daf66604b09f24e7c7109046fd6e84739430be5165f3b5"
         ),
         .binaryTarget(
             name: "WebRTC",
