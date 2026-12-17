@@ -31,7 +31,7 @@ In Xcode: File → Add Package Dependencies → Enter:
 https://github.com/cometchat/calls-sdk-ios.git
 ```
 
-Select version `5.1.0` or later. Add `CometChatCallsSDK` to your target.
+Select version `5.2.0` or later. Add `CometChatCallsSDK` to your target.
 
 ### 2. Info.plist Permissions
 

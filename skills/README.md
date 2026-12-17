@@ -46,7 +46,7 @@ Each skill has a `description` field in its YAML frontmatter that lists trigger 
 
 ## Compatibility
 
-- CometChat Calls SDK v5 (5.1.0+)
+- CometChat Calls SDK v5 (5.2.0+)
 - CometChat Chat SDK 4.1.10 or later — required by the Push Notifications SDK 2.0 chat and calls products; the Chat SDK carries no call signalling
 - Swift 5.0+, SwiftUI
 - iOS 15.1+, Xcode 16.4+
